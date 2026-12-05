@@ -2,4 +2,4 @@ https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/pr
 https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/https.txt
 https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/socks5.txt
 https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/sstp.txt
-
+https://raw.githubusercontent.com/yutian81/Keepalive/refs/heads/main/9r-proxy/socks5-otc.txt
